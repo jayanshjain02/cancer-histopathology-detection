@@ -1,0 +1,11 @@
+gradio
+torch
+torchvision
+timm
+opencv-python
+Pillow
+numpy
+matplotlib
+scikit-learn
+seaborn
+h5py
